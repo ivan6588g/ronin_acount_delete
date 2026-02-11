@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eliminación de Cuenta | Ronin Burgers</title>
+  <style>
+    :root{
+      --bg:#000000;
+      --gold:#D4AF37;
+      --text:#eaeaea;
+      --card:#0f0f0f;
+      --line:#1f1f1f;
+    }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height:1.6;
+    }
+    header{
+      padding:40px 20px;
+      text-align:center;
+      border-bottom:1px solid var(--line);
+      background: linear-gradient(to bottom, rgba(212,175,55,.15), transparent);
+    }
+    h1{
+      color:var(--gold);
+      margin-bottom:10px;
+    }
+    .container{
+      max-width:900px;
+      margin:40px auto;
+      padding:0 20px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:12px;
+      padding:20px;
+      margin-bottom:20px;
+    }
+    h2{
+      color:var(--gold);
+      margin-top:0;
+    }
+    a{
+      color:var(--gold);
+      text-decoration:none;
+    }
+    footer{
+      text-align:center;
+      padding:20px;
+      border-top:1px solid var(--line);
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Solicitud de Eliminación de Cuenta</h1>
+  <p>Ronin Burgers by Hanzo Riders</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>¿Cómo solicitar la eliminación de tu cuenta?</h2>
+    <p>
+      Si deseas eliminar tu cuenta y los datos asociados a la aplicación <strong>Ronin Burgers</strong>,
+      debes enviar un correo electrónico desde la cuenta registrada en la app a:
+    </p>
+    <p>
+      📩 <strong><a href="mailto:hihernandezoropeza@gmail.com">hihernandezoropeza@gmail.com</a></strong>
+    </p>
+    <p>
+      En el asunto escribe: <strong>"Solicitud de eliminación de cuenta"</strong>.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Datos que se eliminarán</h2>
+    <ul>
+      <li>Nombre</li>
+      <li>Correo electrónico</li>
+      <li>Teléfono (si aplica)</li>
+      <li>Historial de puntos o recompensas</li>
+      <li>Información de perfil registrada en la app</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Datos que podrían conservarse</h2>
+    <p>
+      Podemos conservar cierta información durante un periodo limitado únicamente para:
+    </p>
+    <ul>
+      <li>Cumplimiento de obligaciones legales</li>
+      <li>Prevención de fraude</li>
+      <li>Resolución de disputas</li>
+    </ul>
+    <p>
+      Una vez cumplidos los plazos legales aplicables, la información será eliminada de manera definitiva.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Tiempo de respuesta</h2>
+    <p>
+      Las solicitudes serán procesadas en un plazo máximo de <strong>15 días hábiles</strong>.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  © <span id="year"></span> Ronin Burgers · Todos los derechos reservados
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
